@@ -22,7 +22,7 @@ Note: actual char array inside a ByteArray is null terminated to avoid undefined
 
 
 ## Usage
-Simply copy files into you project and include "bytearray.h"
+Simply copy files into your project and include "bytearray.h"
 
 ```cpp
 #include "bytearray.h"
